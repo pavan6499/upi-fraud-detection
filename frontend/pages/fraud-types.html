@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud Types | UPI Fraud Guard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">🛡️ UPI Fraud Guard</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="fraud-types.html" class="active">Fraud Types</a></li>
+                <li><a href="detector.html">Check Fraud</a></li>
+                <li><a href="checklist.html">RBI Checklist</a></li>
+                <li><a href="security.html">Security</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="padding: 50px 0;">
+        <div class="container">
+            <h1>Types of Banking & UPI Fraud</h1>
+            <p>Learn how each scam works so you can recognize it before losing money.</p>
+        </div>
+    </header>
+
+    <!-- Fraud Type Sections -->
+    <section class="section">
+        <div class="container">
+
+            <!-- 1. PHISHING -->
+            <div class="fraud-detail" id="phishing">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">🎣</span>
+                    <div>
+                        <h2>1. Phishing Attacks</h2>
+                        <span class="card-tag danger">High Risk</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Scammers send fake SMS, emails, or WhatsApp messages that look like they're from your bank, Paytm, PhonePe, or Google Pay. The message contains a link to a fake website that looks identical to the real login page. When you enter your username, password, or OTP, the scammer captures everything.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p><em>"Dear Customer, your SBI account will be blocked in 24 hours due to incomplete KYC. Click here to update: http://sbi-kyc-update.fake.com"</em></p>
+                        <p>The link opens a fake SBI login page. Victim enters credentials → account compromised.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Urgent threats: "Account blocked in 24 hours"</li>
+                            <li>Misspelled bank names or URLs (e.g., sb1.com instead of sbi.co.in)</li>
+                            <li>Asking for OTP, PIN, or password via link/SMS</li>
+                            <li>Generic greeting: "Dear Customer" instead of your name</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>Never click links in unsolicited SMS/emails</li>
+                            <li>Type your bank's official URL directly in the browser</li>
+                            <li>Call the number on the back of your debit card to verify</li>
+                            <li>Report phishing SMS to 1909 (TRAI DND)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. FAKE UPI REQUESTS -->
+            <div class="fraud-detail" id="fake-upi">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">💸</span>
+                    <div>
+                        <h2>2. Fake UPI Collect Requests</h2>
+                        <span class="card-tag danger">Very Common</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Scammers send a UPI "collect" or "request money" notification that looks like you received money. The message might say "Payment of ₹5,000 received" but it's actually asking YOU to pay. When the victim enters their UPI PIN thinking they're accepting money, money gets debited from their account instead.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p>A buyer on OLX asks the seller to "verify their UPI by accepting ₹1". The seller sees a request and enters PIN — ₹1 goes out. Then the scammer sends a ₹50,000 collect request disguised as "refund" and the seller approves it by mistake.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Request to "accept payment" or "verify UPI" during online sales</li>
+                            <li>Notification shows "Pay" instead of "Receive"</li>
+                            <li>Unknown UPI ID sending collect requests</li>
+                            <li>Amount in request doesn't match what was discussed</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>Always read the screen: "Pay" means money leaves YOUR account</li>
+                            <li>Never enter UPI PIN to "receive" money — receiving doesn't need PIN</li>
+                            <li>Decline unknown collect requests immediately</li>
+                            <li>Use our <a href="detector.html">Fraud Checker</a> before approving large payments</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. QR CODE SCAMS -->
+            <div class="fraud-detail" id="qr-scam">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">📱</span>
+                    <div>
+                        <h2>3. QR Code Scams</h2>
+                        <span class="card-tag warning">Medium Risk</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Scammers share fake QR codes through OLX ads, WhatsApp, job offer posters, or parking meters. When you scan the QR code with any UPI app, it opens a payment screen to send money TO the scammer — not receive money from them. Many victims think scanning = receiving payment.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p>A "work from home" job ad on WhatsApp asks candidates to scan a QR code for "registration fee refund of ₹500". The victim scans it, sees ₹500, enters PIN — and ₹500 is debited from their account instead of credited.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Asked to scan QR to "receive" money (receiving never requires scanning a stranger's QR)</li>
+                            <li>QR code shared on WhatsApp/Telegram for jobs, prizes, or refunds</li>
+                            <li>Payment screen shows "Pay to [unknown name]" after scanning</li>
+                            <li>Sticker QR codes on public places tampered or overlaid</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>Check the payment screen carefully before entering PIN</li>
+                            <li>Never scan QR codes from unknown people for "refunds" or "prizes"</li>
+                            <li>For sales, only share YOUR QR to receive — never scan theirs</li>
+                            <li>Verify recipient name and amount before confirming payment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. VISHING -->
+            <div class="fraud-detail" id="vishing">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">📞</span>
+                    <div>
+                        <h2>4. Vishing & Social Engineering</h2>
+                        <span class="card-tag danger">High Risk</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Scammers call pretending to be bank officials, RBI employees, police, or customer care. They create panic ("Your account is being used for money laundering") and ask you to share OTP, install remote access apps (AnyDesk, TeamViewer), or transfer money to a "safe account". Some also use AI voice cloning to sound like family members.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p>Caller: "I'm from RBI Cyber Cell. Your Aadhaar is linked to a fraud account. To protect your money, transfer all funds to this safe RBI account immediately." Victim panics and transfers ₹2 lakhs.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Caller asks for OTP, UPI PIN, or CVV</li>
+                            <li>Asks to install AnyDesk, TeamViewer, or QuickSupport</li>
+                            <li>Claims to be RBI/police and asks for money transfer</li>
+                            <li>Creates extreme urgency or fear</li>
+                            <li>Caller ID shows a mobile number, not official landline</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>Hang up immediately — no bank/RBI/police asks for OTP or remote access</li>
+                            <li>Call your bank using the number on your card (not the caller's number)</li>
+                            <li>Never install remote access apps for "verification"</li>
+                            <li>Report to Cyber Crime Helpline: <strong>1930</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. ACCOUNT TAKEOVER -->
+            <div class="fraud-detail" id="takeover">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">🔓</span>
+                    <div>
+                        <h2>5. Account Takeover</h2>
+                        <span class="card-tag danger">Critical</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Attackers gain access to your bank account, email, or UPI app through leaked passwords (data breaches), SIM swapping, malware on your phone, or stolen devices. Once inside, they change passwords, add beneficiaries, and transfer money before you notice.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p>Attacker uses a password leaked from an old data breach to log into victim's net banking. They add a new beneficiary and transfer ₹3 lakhs within 10 minutes. Victim discovers it only when they get a debit SMS.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Sudden loss of mobile network (possible SIM swap)</li>
+                            <li>Login alerts from unknown devices or locations</li>
+                            <li>Password reset emails you didn't request</li>
+                            <li>Unknown beneficiaries added to your account</li>
+                            <li>Unexpected debit SMS/notifications</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>Use unique strong passwords + two-factor authentication (2FA)</li>
+                            <li>Enable login alerts on all banking apps</li>
+                            <li>If SIM stops working, contact your telecom provider immediately</li>
+                            <li>Freeze account via bank helpline if you suspect takeover</li>
+                            <li>File complaint at <strong>cybercrime.gov.in</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. FAKE INVESTMENT -->
+            <div class="fraud-detail" id="investment">
+                <div class="fraud-detail-header">
+                    <span class="fraud-detail-icon">📈</span>
+                    <div>
+                        <h2>6. Fake Investment & Lottery Scams</h2>
+                        <span class="card-tag warning">Growing Fast</span>
+                    </div>
+                </div>
+                <div class="fraud-detail-body">
+                    <div class="detail-block">
+                        <h4>How It Works</h4>
+                        <p>Scammers promise high returns through fake crypto platforms, stock trading apps, or "task-based earning" schemes on WhatsApp and Telegram. They show fake profit screenshots, let you withdraw small amounts initially (to build trust), then take large deposits before disappearing.</p>
+                    </div>
+                    <div class="detail-block example">
+                        <h4>📌 Real Example</h4>
+                        <p>Telegram group promises 30% daily returns on "USDT trading". Victim invests ₹10,000, sees fake ₹13,000 balance, withdraws ₹3,000 successfully. Trusting the platform, they invest ₹5 lakhs — the app stops working and the group admins vanish.</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>🚩 Red Flags</h4>
+                        <ul>
+                            <li>Guaranteed high returns (e.g., "double money in 24 hours")</li>
+                            <li>Pressure to invest quickly or "limited slots"</li>
+                            <li>App not on Play Store / unknown APK download</li>
+                            <li>WhatsApp/Telegram groups with only profit screenshots</li>
+                            <li>Withdrawal blocked after large deposit</li>
+                        </ul>
+                    </div>
+                    <div class="detail-block safe">
+                        <h4>✅ What To Do</h4>
+                        <ul>
+                            <li>If returns sound too good to be true, they are</li>
+                            <li>Only invest through SEBI-registered platforms</li>
+                            <li>Never download unknown trading APKs</li>
+                            <li>Report fraudulent apps to Google/Apple and Cyber Crime portal</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Report Fraud CTA -->
+    <section class="cta section">
+        <div class="container">
+            <h2>🚨 Been Targeted by a Scam?</h2>
+            <p>Act fast — the first 30 minutes are critical to freeze transactions.</p>
+            <div class="card" style="max-width: 700px; margin: 20px auto; cursor: default; text-align: left;">
+                <h3>Emergency Steps</h3>
+                <ol style="padding-left: 20px; margin-top: 10px; color: #555;">
+                    <li><strong>Call 1930</strong> — National Cyber Crime Helpline</li>
+                    <li><strong>Call your bank</strong> — Request immediate account/card freeze</li>
+                    <li><strong>File complaint</strong> — <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></li>
+                    <li><strong>Screenshot everything</strong> — UPI IDs, chat logs, transaction details</li>
+                    <li><strong>Don't delete</strong> — Keep all messages and call records as evidence</li>
+                </ol>
+            </div>
+            <a href="detector.html" class="btn btn-primary">Check a Suspicious Transaction →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>UPI Fraud Guard</strong> — Academic Project on Banking Fraud Detection & Prevention</p>
+            <p class="disclaimer">⚠️ Disclaimer: This is an educational prototype, not an official banking or RBI product.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

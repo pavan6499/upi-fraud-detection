@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBI Compliance Checklist | UPI Fraud Guard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">🛡️ UPI Fraud Guard</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="fraud-types.html">Fraud Types</a></li>
+                <li><a href="detector.html">Check Fraud</a></li>
+                <li><a href="checklist.html" class="active">RBI Checklist</a></li>
+                <li><a href="security.html">Security</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 40px 0;">
+        <div class="container">
+            <h1>📋 RBI Compliance Checklist</h1>
+            <p>Digital payment security requirements for banks, UPI apps, and payment providers</p>
+        </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <section class="progress-section">
+        <div class="container">
+            <div class="progress-header">
+                <span>Compliance Progress</span>
+                <span id="progressText">0 / 30 completed (0%)</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- Section 1: RBI Digital Payment Guidelines -->
+            <div class="checklist-section">
+                <h2>1. RBI Digital Payment Security Guidelines</h2>
+                <p class="section-note">Based on RBI Master Direction on Digital Payment Security Controls (2021)</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi1">
+                    <span class="checklist-text">
+                        <strong>Multi-factor authentication (MFA)</strong> enabled for all digital payment transactions above ₹5,000
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi2">
+                    <span class="checklist-text">
+                        <strong>Transaction alerts</strong> sent via SMS/email for every payment within 30 seconds
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi3">
+                    <span class="checklist-text">
+                        <strong>Cooling period</strong> enforced for new beneficiaries (minimum 30 minutes to 4 hours)
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi4">
+                    <span class="checklist-text">
+                        <strong>Daily transaction limits</strong> configurable by customer with default caps
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi5">
+                    <span class="checklist-text">
+                        <strong>Session timeout</strong> after 5 minutes of inactivity on banking apps
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="rbi6">
+                    <span class="checklist-text">
+                        <strong>Device binding</strong> — UPI/app linked to registered mobile device
+                    </span>
+                </label>
+            </div>
+
+            <!-- Section 2: UPI Security -->
+            <div class="checklist-section">
+                <h2>2. UPI Security Requirements</h2>
+                <p class="section-note">As per NPCI UPI guidelines and RBI circulars</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi1">
+                    <span class="checklist-text">
+                        <strong>UPI PIN never stored</strong> on server — only on customer's device secure element
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi2">
+                    <span class="checklist-text">
+                        <strong>Collect request expiry</strong> — auto-decline after 30 minutes if not actioned
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi3">
+                    <span class="checklist-text">
+                        <strong>Clear Pay vs Receive UI</strong> — distinct colors/labels so user knows money direction
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi4">
+                    <span class="checklist-text">
+                        <strong>Per-transaction UPI limit</strong> of ₹1,00,000 (as per NPCI norms)
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi5">
+                    <span class="checklist-text">
+                        <strong>Spam collect request reporting</strong> mechanism available in app
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="upi6">
+                    <span class="checklist-text">
+                        <strong>QR code validation</strong> — show recipient name before payment confirmation
+                    </span>
+                </label>
+            </div>
+
+            <!-- Section 3: KYC -->
+            <div class="checklist-section">
+                <h2>3. Customer KYC & Account Safety</h2>
+                <p class="section-note">RBI KYC Master Direction requirements</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="kyc1">
+                    <span class="checklist-text">
+                        <strong>Full KYC</strong> completed for accounts with transaction limits above ₹1,00,000/year
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="kyc2">
+                    <span class="checklist-text">
+                        <strong>Re-KYC</strong> performed periodically (every 2 years for high-risk, 10 years for low-risk)
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="kyc3">
+                    <span class="checklist-text">
+                        <strong>Mobile number verification</strong> via OTP before account activation
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="kyc4">
+                    <span class="checklist-text">
+                        <strong>Account freeze mechanism</strong> available via SMS keyword or customer care
+                    </span>
+                </label>
+            </div>
+
+            <!-- Section 4: Fraud Reporting -->
+            <div class="checklist-section">
+                <h2>4. Fraud Reporting & Response</h2>
+                <p class="section-note">RBI guidelines on limiting customer liability</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="fraud1">
+                    <span class="checklist-text">
+                        <strong>24/7 fraud helpline</strong> number prominently displayed in app and website
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="fraud2">
+                    <span class="checklist-text">
+                        <strong>Zero liability</strong> if customer reports unauthorized transaction within 3 working days
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="fraud3">
+                    <span class="checklist-text">
+                        <strong>Transaction reversal</strong> process initiated within 10 working days of complaint
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="fraud4">
+                    <span class="checklist-text">
+                        <strong>Fraud education</strong> — in-app tips and warnings about common scams
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="fraud5">
+                    <span class="checklist-text">
+                        <strong>Cyber crime portal link</strong> (cybercrime.gov.in) accessible from app
+                    </span>
+                </label>
+            </div>
+
+            <!-- Section 5: IT Act -->
+            <div class="checklist-section">
+                <h2>5. IT Act 2000 Compliance</h2>
+                <p class="section-note">Legal framework for cybercrime and electronic transactions</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="it1">
+                    <span class="checklist-text">
+                        <strong>Section 66C</strong> — Identity theft (using someone's password/electronic signature) punishable up to 3 years
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="it2">
+                    <span class="checklist-text">
+                        <strong>Section 66D</strong> — Cheating by personation using computer resource punishable up to 3 years
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="it3">
+                    <span class="checklist-text">
+                        <strong>Section 43A</strong> — Compensation for failure to protect sensitive personal data
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="it4">
+                    <span class="checklist-text">
+                        <strong>Audit logs maintained</strong> for all digital transactions (minimum 5 years retention)
+                    </span>
+                </label>
+            </div>
+
+            <!-- Section 6: Data Privacy -->
+            <div class="checklist-section">
+                <h2>6. Customer Data Privacy</h2>
+                <p class="section-note">RBI data localization and privacy requirements</p>
+
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="priv1">
+                    <span class="checklist-text">
+                        <strong>Payment data stored in India</strong> — all transaction data localized as per RBI mandate
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="priv2">
+                    <span class="checklist-text">
+                        <strong>Minimal data collection</strong> — only collect data necessary for transaction processing
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="priv3">
+                    <span class="checklist-text">
+                        <strong>Consent before sharing</strong> customer data with third parties
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="priv4">
+                    <span class="checklist-text">
+                        <strong>Right to data deletion</strong> — customer can request account and data removal
+                    </span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox" data-id="priv5">
+                    <span class="checklist-text">
+                        <strong>Encryption</strong> — TLS 1.2+ for data in transit, AES-256 for data at rest
+                    </span>
+                </label>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="checklist-actions">
+                <button class="btn btn-primary" onclick="window.print()">🖨️ Print Checklist</button>
+                <button class="btn btn-secondary" onclick="resetChecklist()" style="color:#333; border-color:#999;">🔄 Reset All</button>
+            </div>
+
+            <!-- Compliance Summary -->
+            <div class="compliance-summary card" id="summaryBox" style="cursor: default; margin-top: 30px;">
+                <h3>Compliance Summary</h3>
+                <p id="summaryText">Check items above to see your compliance status.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>UPI Fraud Guard</strong> — Academic Project</p>
+            <p class="disclaimer">⚠️ This checklist is for educational purposes. Refer to official RBI/NPCI documents for actual compliance.</p>
+        </div>
+    </footer>
+
+    <script src="../js/checklist.js"></script>
+</body>
+</html>

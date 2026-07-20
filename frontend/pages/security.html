@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security & Privacy | UPI Fraud Guard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">🛡️ UPI Fraud Guard</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="fraud-types.html">Fraud Types</a></li>
+                <li><a href="detector.html">Check Fraud</a></li>
+                <li><a href="checklist.html">RBI Checklist</a></li>
+                <li><a href="security.html">Security</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 40px 0;">
+        <div class="container">
+            <h1>🔒 Security & Privacy Recommendations</h1>
+            <p>Endpoint, network, and customer privacy controls for digital banking</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- Endpoint Security -->
+            <div class="checklist-section">
+                <h2>1. Endpoint Security Controls</h2>
+                <p class="section-note">Protect customer devices used for UPI/banking</p>
+
+                <div class="detail-block safe">
+                    <h4>Recommended Controls</h4>
+                    <ul>
+                        <li><strong>Device binding</strong> — Link UPI app to one registered device; alert on new device login</li>
+                        <li><strong>Biometric + PIN</strong> — Require fingerprint/face ID plus UPI PIN for transactions</li>
+                        <li><strong>App integrity check</strong> — Detect rooted/jailbroken devices and warn or block transactions</li>
+                        <li><strong>Anti-screenshot</strong> — Block screenshots on OTP/PIN screens</li>
+                        <li><strong>Auto-lock</strong> — Lock app after 30 seconds of inactivity</li>
+                        <li><strong>Malware detection</strong> — Scan for keyloggers, overlay attacks, and remote access apps (AnyDesk, TeamViewer)</li>
+                        <li><strong>OS updates</strong> — Warn users running outdated Android/iOS versions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Network Security -->
+            <div class="checklist-section">
+                <h2>2. Network Security Controls</h2>
+                <p class="section-note">Secure communication between app, bank, and NPCI</p>
+
+                <div class="detail-block safe">
+                    <h4>Recommended Controls</h4>
+                    <ul>
+                        <li><strong>TLS 1.3 encryption</strong> — All API calls between app and server encrypted in transit</li>
+                        <li><strong>Certificate pinning</strong> — App only trusts bank's official SSL certificate (prevents MITM attacks)</li>
+                        <li><strong>VPN/proxy detection</strong> — Warn when user is on public WiFi or VPN during transactions</li>
+                        <li><strong>Rate limiting</strong> — Max 5 failed login attempts before temporary lockout</li>
+                        <li><strong>IP geolocation alerts</strong> — Notify if login from unusual location</li>
+                        <li><strong>API gateway firewall</strong> — WAF (Web Application Firewall) to block injection attacks</li>
+                        <li><strong>Network segmentation</strong> — Payment systems isolated from general IT network</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Customer Privacy Risks -->
+            <div class="checklist-section">
+                <h2>3. Customer Privacy Risks</h2>
+                <p class="section-note">How customer data can be misused in digital payments</p>
+
+                <div class="detail-block example">
+                    <h4>🚩 Privacy Risks Identified</h4>
+                    <ul>
+                        <li><strong>Data harvesting</strong> — Fake apps collecting contacts, SMS, and location beyond what's needed</li>
+                        <li><strong>SMS reading</strong> — Malicious apps reading OTP SMS without user knowledge</li>
+                        <li><strong>Transaction profiling</strong> — Third parties tracking spending patterns for targeted scams</li>
+                        <li><strong>UPI ID exposure</strong> — Sharing UPI ID publicly enables spam collect requests</li>
+                        <li><strong>Screenshot sharing</strong> — Sharing payment screenshots leaks UPI ID, phone number, bank name</li>
+                        <li><strong>Social engineering via data leaks</strong> — Breached data (email, phone) used for personalized phishing</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block safe">
+                    <h4>✅ Privacy Protection Measures</h4>
+                    <ul>
+                        <li><strong>Minimal permissions</strong> — App should only request necessary permissions (no contact access for UPI)</li>
+                        <li><strong>Data localization</strong> — All payment data stored on servers within India (RBI mandate)</li>
+                        <li><strong>Masked UPI IDs</strong> — Show partial UPI ID in notifications (e.g., rahu***@oksbi)</li>
+                        <li><strong>Consent-based sharing</strong> — Explicit opt-in before sharing data with merchants/third parties</li>
+                        <li><strong>Right to deletion</strong> — Allow customers to delete account and associated data</li>
+                        <li><strong>Anonymized analytics</strong> — Use aggregated data for fraud detection, not individual tracking</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Social Engineering Detection -->
+            <div class="checklist-section">
+                <h2>4. Social Engineering Detection (Our Prototype)</h2>
+                <p class="section-note">How our fraud detection engine addresses social engineering</p>
+
+                <div class="detail-block">
+                    <h4>Detection Mechanisms Implemented</h4>
+                    <ul>
+                        <li><strong>Keyword analysis</strong> — Flags OTP, verify, refund, urgent, KYC in transaction notes</li>
+                        <li><strong>Pay vs Receive confusion</strong> — Critical alert when user tries to "receive" with PIN entry</li>
+                        <li><strong>Amount anomaly</strong> — High amounts at unusual hours flagged automatically</li>
+                        <li><strong>Unknown recipient</strong> — Extra scrutiny for payments to unverified UPI IDs</li>
+                        <li><strong>Risk scoring</strong> — Combined score (0–100) with actionable warnings</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Framework -->
+            <div class="checklist-section">
+                <h2>5. Legal Framework (IT Act & RBI)</h2>
+                <p class="section-note">Laws applicable to banking fraud cases in India</p>
+
+                <table class="legal-table">
+                    <thead>
+                        <tr>
+                            <th>Law / Section</th>
+                            <th>Offense</th>
+                            <th>Penalty</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>IT Act Section 66C</td>
+                            <td>Identity theft (misusing passwords, digital signatures)</td>
+                            <td>Up to 3 years + fine</td>
+                        </tr>
+                        <tr>
+                            <td>IT Act Section 66D</td>
+                            <td>Cheating by impersonation using computer</td>
+                            <td>Up to 3 years + fine</td>
+                        </tr>
+                        <tr>
+                            <td>IT Act Section 43A</td>
+                            <td>Failure to protect sensitive personal data</td>
+                            <td>Compensation to affected person</td>
+                        </tr>
+                        <tr>
+                            <td>IPC Section 420</td>
+                            <td>Cheating and dishonestly inducing delivery of property</td>
+                            <td>Up to 7 years + fine</td>
+                        </tr>
+                        <tr>
+                            <td>RBI Guidelines</td>
+                            <td>Bank failure to secure digital payments</td>
+                            <td>Regulatory action + customer compensation</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>UPI Fraud Guard</strong> — Academic Project</p>
+            <p class="disclaimer">⚠️ Educational prototype. Refer to official RBI/IT Act documents for legal compliance.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

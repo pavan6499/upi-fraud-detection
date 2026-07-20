@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPI Fraud Guard | Banking Fraud Awareness</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">🛡️ UPI Fraud Guard</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/fraud-types.html">Fraud Types</a></li>
+                <li><a href="pages/detector.html">Check Fraud</a></li>
+                <li><a href="pages/checklist.html">RBI Checklist</a></li>
+                <li><a href="pages/security.html">Security</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Protect Yourself from UPI & Banking Fraud</h1>
+            <p>Learn how scammers trick people — and how to stay safe before you pay.</p>
+            <a href="pages/detector.html" class="btn btn-primary">Check a Transaction</a>
+            <a href="pages/fraud-types.html" class="btn btn-secondary">Learn Fraud Types</a>
+        </div>
+    </header>
+
+    <!-- Stats / Alert Banner -->
+    <section class="alert-banner">
+        <div class="container">
+            <p>⚠️ <strong>Did you know?</strong> Thousands of Indians lose money every day to fake UPI requests, phishing links, and OTP scams. Never share your OTP with anyone.</p>
+        </div>
+    </section>
+
+    <!-- Fraud Type Cards -->
+    <section class="fraud-cards section">
+        <div class="container">
+            <h2>Common Fraud Types in India</h2>
+            <p class="section-desc">Tap a card to learn how each scam works.</p>
+
+            <div class="card-grid">
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#phishing'">
+                    <div class="card-icon">🎣</div>
+                    <h3>Phishing</h3>
+                    <p>Fake SMS, emails, or websites that look like your bank to steal login details.</p>
+                    <span class="card-tag danger">High Risk</span>
+                </div>
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#fake-upi'">
+                    <div class="card-icon">💸</div>
+                    <h3>Fake UPI Requests</h3>
+                    <p>Scammers send "collect money" requests disguised as payments you received.</p>
+                    <span class="card-tag danger">Very Common</span>
+                </div>
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#qr-scam'">
+                    <div class="card-icon">📱</div>
+                    <h3>QR Code Scams</h3>
+                    <p>Fake QR codes on ads or shops that send money to scammers when scanned.</p>
+                    <span class="card-tag warning">Medium Risk</span>
+                </div>
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#vishing'">
+                    <div class="card-icon">📞</div>
+                    <h3>Vishing / Social Engineering</h3>
+                    <p>Callers pretend to be bank, RBI, or police and ask for OTP or remote access.</p>
+                    <span class="card-tag danger">High Risk</span>
+                </div>
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#takeover'">
+                    <div class="card-icon">🔓</div>
+                    <h3>Account Takeover</h3>
+                    <p>Hackers use leaked passwords or SIM swap to access and drain your account.</p>
+                    <span class="card-tag danger">Critical</span>
+                </div>
+
+                <div class="card" onclick="window.location='pages/fraud-types.html#investment'">
+                    <div class="card-icon">📈</div>
+                    <h3>Fake Investment Scams</h3>
+                    <p>"Double your money" schemes on WhatsApp, Telegram, or fake trading apps.</p>
+                    <span class="card-tag warning">Growing Fast</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Tips -->
+    <section class="safety-tips section bg-light">
+        <div class="container">
+            <h2>10 Golden Rules to Stay Safe</h2>
+            <ol class="tips-list">
+                <li><strong>Never share OTP</strong> — Bank, RBI, and UPI apps never ask for OTP over phone or chat.</li>
+                <li><strong>Read before you pay</strong> — Check if it's "Pay" or "Request" before entering UPI PIN.</li>
+                <li><strong>Verify UPI ID</strong> — Confirm recipient name matches who you're paying.</li>
+                <li><strong>Don't click unknown links</strong> — Especially SMS links about KYC, refunds, or lottery wins.</li>
+                <li><strong>No remote access apps</strong> — Never install AnyDesk/TeamViewer for "bank verification".</li>
+                <li><strong>Use official apps only</strong> — Download from Play Store / App Store, not random links.</li>
+                <li><strong>Enable transaction alerts</strong> — SMS/email alerts help you spot fraud quickly.</li>
+                <li><strong>Set UPI daily limits</strong> — Lower limits reduce damage if something goes wrong.</li>
+                <li><strong>Report immediately</strong> — Call 1930 (Cyber Crime Helpline) or your bank's fraud number.</li>
+                <li><strong>When in doubt, don't pay</strong> — Call your bank on the official number printed on your card.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Quick Action -->
+    <section class="cta section">
+        <div class="container">
+            <h2>Try Our Fraud Detection Tool</h2>
+            <p>Enter transaction details and get an instant risk assessment based on common fraud patterns.</p>
+            <a href="pages/detector.html" class="btn btn-primary">Open Fraud Checker →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>UPI Fraud Guard</strong> — Academic Project on Banking Fraud Detection & Prevention</p>
+            <p class="disclaimer">⚠️ Disclaimer: This is an educational prototype, not an official banking or RBI product. Always verify with your bank for real transactions.</p>
+            <p>© 2026 | [Your Name] | [Your College Name]</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

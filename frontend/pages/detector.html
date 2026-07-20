@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud Detector | UPI Fraud Guard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">🛡️ UPI Fraud Guard</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="fraud-types.html">Fraud Types</a></li>
+                <li><a href="detector.html" class="active">Check Fraud</a></li>
+                <li><a href="checklist.html">RBI Checklist</a></li>
+                <li><a href="security.html">Security</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 40px 0;">
+        <div class="container">
+            <h1>🔍 UPI Fraud Checker</h1>
+            <p>Enter transaction details to get an instant risk assessment</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="detector-layout">
+
+                <!-- Input Form -->
+                <div class="detector-form card" style="cursor: default;">
+                    <h3>Transaction Details</h3>
+                    <form id="fraudForm">
+
+                        <div class="form-group">
+                            <label for="upi_id">UPI ID / VPA *</label>
+                            <input type="text" id="upi_id" name="upi_id"
+                                   placeholder="e.g. merchant@paytm" required>
+                            <small>Format: name@bankhandle</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amount">Amount (₹) *</label>
+                            <input type="number" id="amount" name="amount"
+                                   placeholder="e.g. 5000" min="1" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="note">Transaction Note / Message</label>
+                            <input type="text" id="note" name="note"
+                                   placeholder="e.g. Payment for phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tx_type">Transaction Type *</label>
+                            <select id="tx_type" name="tx_type">
+                                <option value="pay">Pay (Send Money)</option>
+                                <option value="receive">Receive / Accept Payment</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="hour">Time of Transaction (Hour)</label>
+                            <select id="hour" name="hour">
+                                <option value="9">9 AM - Normal hours</option>
+                                <option value="12">12 PM - Normal hours</option>
+                                <option value="18">6 PM - Normal hours</option>
+                                <option value="22">10 PM - Late night</option>
+                                <option value="2">2 AM - Unusual hour</option>
+                                <option value="4">4 AM - Unusual hour</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="is_known_recipient" name="is_known_recipient">
+                                Recipient is a known/trusted contact
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width:100%; margin:0;">
+                            🔍 Check for Fraud
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Result Panel -->
+                <div class="detector-result" id="resultPanel">
+                    <div class="result-placeholder card" style="cursor: default;">
+                        <div style="font-size: 3rem; margin-bottom: 10px;">🛡️</div>
+                        <h3>Ready to Scan</h3>
+                        <p>Fill in the transaction details and click "Check for Fraud" to see the risk assessment.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quick Test Buttons -->
+            <div class="quick-tests">
+                <h3>Try Sample Scenarios:</h3>
+                <div class="test-buttons">
+                    <button class="btn-test safe" onclick="loadTest('safe')">✅ Safe Payment</button>
+                    <button class="btn-test suspicious" onclick="loadTest('suspicious')">⚠️ Suspicious</button>
+                    <button class="btn-test danger" onclick="loadTest('danger')">🚨 Known Scam</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>UPI Fraud Guard</strong> — Academic Project</p>
+            <p class="disclaimer">⚠️ Educational prototype only. Always verify with your bank for real transactions.</p>
+        </div>
+    </footer>
+
+    <script src="../js/detector.js"></script>
+</body>
+</html>
